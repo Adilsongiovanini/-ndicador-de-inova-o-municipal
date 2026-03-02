@@ -4,7 +4,7 @@ This repository contains the data and methodological description used to constru
 
 The project builds synthetic indices to measure different dimensions of municipal digital innovation and evaluates their structural coordination using the **Coupling Coordination Degree (CCD)** framework.
 
----
+
 
 ## Overview
 
@@ -22,7 +22,7 @@ The goal is to evaluate:
 2. Structural asymmetries between scalable and physical-digital innovation.
 3. The coordination degree between both dimensions.
 
----
+
 
 ## 📊 Data source
 
@@ -30,7 +30,7 @@ The goal is to evaluate:
 - **Institution:** IBGE  
 - **Year:** 2024  
 
----
+
 
 ## Innovation classification
 
@@ -49,7 +49,7 @@ Examples include:
 
 These services are information-based and characterized by near-zero marginal diffusion cost.
 
----
+
 
 ### Physical-digital innovation
 
@@ -64,7 +64,7 @@ Examples include:
 
 These innovations require physical infrastructure and maintenance.
 
----
+
 
 ## 📐 Index construction
 
@@ -81,7 +81,7 @@ where:
 
 Values range from 0 to 1.
 
----
+
 
 ### 2. Physical-Digital Innovation Index
 
@@ -107,7 +107,7 @@ Interpretation:
 - Near zero → balanced trajectory
 - Negative → physical infrastructure-led innovation
 
----
+
 
 ## Entropy Weight Method (EWM)
 
@@ -147,7 +147,7 @@ I_i = \sum_{j=1}^{m} w_j x_{ij}
 
 Indicators with greater dispersion receive higher weights.
 
----
+
 
 ## Coupling Coordination Degree (CCD)
 
